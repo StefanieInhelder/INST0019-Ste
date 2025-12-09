@@ -1,0 +1,24 @@
+/* Place your CSS styles in this file */
+
+<link type="text/css" rel="stylesheet" href="02_exercise_Internet Technologies.css">
+
+body {
+background-color: blue;
+}
+
+h1 {
+    text-align: center;
+    font-family: "Source Sans Pro", sans-serif;
+    font-weight: normal;
+    
+}
+ {
+  max-width: 100%;
+  height: auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
